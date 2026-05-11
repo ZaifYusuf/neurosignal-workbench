@@ -1,0 +1,263 @@
+:root {
+  color: #17211b;
+  background: #f7f8f5;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  min-height: 40px;
+  border: 1px solid #23634b;
+  border-radius: 6px;
+  background: #23634b;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 0 16px;
+}
+
+button:disabled {
+  border-color: #a3aca5;
+  background: #d9ded9;
+  color: #647069;
+  cursor: not-allowed;
+}
+
+.workbench {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 24px 0 40px;
+}
+
+.top-bar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 20px;
+}
+
+.top-bar h1 {
+  margin: 0;
+  color: #13221a;
+  font-size: clamp(1.6rem, 3vw, 2.35rem);
+  font-weight: 720;
+  letter-spacing: 0;
+}
+
+.top-bar p {
+  margin: 6px 0 0;
+  color: #526259;
+}
+
+.status-pill {
+  min-width: 150px;
+  border: 1px solid #b9c8bf;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #28352d;
+  font-size: 0.9rem;
+  padding: 8px 12px;
+  text-align: center;
+}
+
+.summary-band {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(120px, 1fr));
+  gap: 1px;
+  overflow: hidden;
+  border: 1px solid #d7ded8;
+  border-radius: 8px;
+  background: #d7ded8;
+}
+
+.summary-band div {
+  min-height: 76px;
+  background: #ffffff;
+  padding: 14px 16px;
+}
+
+.summary-band span {
+  display: block;
+  color: #68746c;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+}
+
+.summary-band strong {
+  display: block;
+  margin-top: 8px;
+  color: #17211b;
+  font-size: 1.05rem;
+}
+
+.control-row {
+  display: grid;
+  grid-template-columns: minmax(160px, auto) minmax(150px, 1fr) repeat(2, minmax(110px, 0.6fr)) minmax(130px, auto);
+  gap: 12px;
+  align-items: end;
+  margin-top: 18px;
+}
+
+.control-row label {
+  display: grid;
+  gap: 6px;
+  color: #4e5c53;
+  font-size: 0.85rem;
+}
+
+.control-row input,
+.control-row select {
+  min-height: 40px;
+  width: 100%;
+  border: 1px solid #bac7bf;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #17211b;
+  padding: 0 10px;
+}
+
+.error-banner {
+  margin-top: 16px;
+  border: 1px solid #d8947b;
+  border-radius: 8px;
+  background: #fff2ec;
+  color: #7d2e16;
+  padding: 12px 14px;
+}
+
+.plot-panel {
+  margin-top: 18px;
+  border: 1px solid #d7ded8;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 12px;
+}
+
+.signal-plot {
+  display: block;
+  width: 100%;
+  min-height: 260px;
+}
+
+.plot-background {
+  fill: #fbfcfa;
+}
+
+.axis {
+  stroke: #728079;
+  stroke-width: 1.4;
+}
+
+.grid-line {
+  stroke: #e3e8e3;
+  stroke-width: 1;
+}
+
+.signal-path {
+  fill: none;
+  stroke: #1666a2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.axis-label {
+  fill: #536158;
+  font-size: 13px;
+}
+
+.plot-title {
+  fill: #17211b;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.annotation-band {
+  margin-top: 18px;
+  border-top: 1px solid #d7ded8;
+  padding-top: 16px;
+}
+
+.annotation-band h2 {
+  margin: 0 0 10px;
+  font-size: 1rem;
+}
+
+.annotation-band p {
+  color: #68746c;
+}
+
+.annotation-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.annotation-labels span {
+  border: 1px solid #b9c8bf;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #2f4136;
+  padding: 5px 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+}
+
+th,
+td {
+  border-bottom: 1px solid #e1e6e1;
+  padding: 10px 8px;
+  text-align: left;
+}
+
+th {
+  color: #506057;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+}
+
+@media (max-width: 820px) {
+  .workbench {
+    width: min(100% - 20px, 1180px);
+    padding-top: 16px;
+  }
+
+  .top-bar {
+    flex-direction: column;
+  }
+
+  .status-pill {
+    width: 100%;
+  }
+
+  .summary-band {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .control-row {
+    grid-template-columns: 1fr;
+  }
+}
